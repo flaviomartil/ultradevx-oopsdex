@@ -140,6 +140,7 @@ These files are made to be unsafe. Don't copy them into a real project.
 | A Django view accepts forms sent from other websites | [`python/django/csrf-exempt.py`](python/django/csrf-exempt.py) |  |
 | A Python page prints a variable without escaping it (XSS) | [`python/unescaped-output.py`](python/unescaped-output.py) |  |
 | A Python variable is put directly into an SQL query | [`python/sql-injection.py`](python/sql-injection.py) |  |
+| A Python variable is put directly into an SQL query (FastAPI) | [`python/sql-injection.fastapi.py`](python/sql-injection.fastapi.py) |  |
 | A Python variable is put into a system command | [`python/shell-command.py`](python/shell-command.py) |  |
 | Django's debug mode is switched on in the code | [`python/django/debug-mode-on/settings.py`](python/django/debug-mode-on/settings.py) |  |
 | Flask's debug mode is switched on in the code | [`python/flask-debug-mode-on.py`](python/flask-debug-mode-on.py)  Fix it |
