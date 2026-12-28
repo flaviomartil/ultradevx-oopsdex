@@ -22,6 +22,7 @@ These files are made to be unsafe. Don't copy them into a real project.
 | Check | File | |
 | --- | --- | --- |
 | A Dart variable is put directly into an SQL query | [`dart/sql-injection.dart`](dart/sql-injection.dart) |  |
+| A Dart variable is put directly into an SQL query (drift) | [`dart/sql-injection.drift.dart`](dart/sql-injection.drift.dart) |  |
 | Dart doesn't check who it is talking to | [`dart/tls-check-off.dart`](dart/tls-check-off.dart) | Fix it |
 | The Flutter app saves a login token without encryption | [`dart/flutter/token-not-encrypted.dart`](dart/flutter/token-not-encrypted.dart) |  |
 
