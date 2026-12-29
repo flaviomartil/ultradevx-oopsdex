@@ -42,6 +42,9 @@ jobs:
       - uses: actions/setup-node@v7
         with:
           node-version: 24
+      - name: Update CHANGELOG with version and date
+        run: |
+          ./scripts/update-changelog.sh "$VERSION"
       - name: Build the VS Code extension
         working-directory: editors/vscode
         run: |
