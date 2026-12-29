@@ -10,7 +10,7 @@ import 'package:drift/native.dart';
 part 'sql-injection.drift.g.dart';
 
 class Users extends Table {
-  IntColumn get id => integer().autoIncrement();
+  IntColumn get id => integer().autoIncrement()();
   TextColumn get name => text()();
 }
 
